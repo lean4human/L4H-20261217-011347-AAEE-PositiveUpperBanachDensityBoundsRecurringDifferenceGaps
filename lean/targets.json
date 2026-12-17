@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-011347-AAEE-PositiveUpperBanachDensityBoundsRecurringDifferenceGaps",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "5a7366ed30f0a6aa143acb83fccfb5853194777f59badd8e474d4c7afb10bf67",
+      "source": {
+        "revision": "124c7b9c73007b01ba813401fa415035d6f5d59a",
+        "path": "README.md",
+        "sha256": "6fc5dd60a5770f7862e243598136ef011232b66bab4250b0f309e6c5b5323ec5",
+        "authors": [
+          "aditya"
+        ],
+        "locator": "Erdős Problem 332 forum post 6247, density definition and assertion, and the linked note, Theorem and final Remark",
+        "prior_credit": "The forum post by aditya credits the observation to GPT 5.5 pro. Its linked note proves the sufficient condition and explicitly gives the two-sided conclusion."
+      },
+      "reading": {
+        "en": {
+          "statement": "If $A\\subseteq\\mathbb{N}$ has positive upper Banach density, then $D(A)$ has bounded gaps.",
+          "title": "Positive upper Banach density gives bounded gaps between recurring differences",
+          "value": "Allows dense intervals to occur anywhere in the natural numbers, with a uniform positive density threshold and arbitrarily large interval lengths."
+        },
+        "zh": {
+          "statement": "若 $A\\subseteq\\mathbb{N}$ 具有正上 Banach 密度，则 $D(A)$ 的间隔有界。",
+          "title": "正上 Banach 密度保证反复出现的差值间隔有界",
+          "value": "允许长区间的起点随长度变化，同时要求这些任意长的区间达到统一的正密度阈值。"
+        }
+      }
+    }
+  }
 }
